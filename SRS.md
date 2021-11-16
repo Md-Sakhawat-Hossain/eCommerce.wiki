@@ -16,26 +16,7 @@
 #                  Software Engineering (CSE - 327)
 #                          15 November 2021
 #   
-Contents
-Revision History…………………………………………………………………………………………………..3
-1. Introduction…………………………………………………………………………………………………….4
-1.1 Purpose …………………………………………………………………………………………….4
-1.2 Intended Audience ……………………………………………………………………………4
-1.3 Intended Use …………………………………………………………………………………….4
-1.4 Product Scope …………………………………………………………………………………..5
-1.5 Risk Definition …………………………………………………………………………………..5
-2. Overall Description ………………………………………………………………………………………….6
-2.1 User Classes and Characteristics ……………………………………………………….6
-2.2 User Needs ……………………………………………………………………………………….6
-2.3 Operating Environment……………………………………………………………………..6
-2.4 Constraints………………………………………………………………………………………..6
-2.5 Assumptions………………………………………………………………………………………6
-3. Requirements ………………………………………………………………………………………………….7
-3.1 Functional Requirements …………………………………………………………..……..7
-3.2 Non Functional Requirements……………………………………………………………7
-4. Appendix………………………………………………………………………………………………………….8
 
- 
 Revision History:
 
 
