@@ -1,7 +1,11 @@
 **Date:**10 November,2021
+
 **Location:**Slack, Meet
+
 **Members:** SH, KH, NJ, SM, JT
+
 **Start time:** 9.15 pm
+
 **End time:** 10.30 pm
 
 # Decisions
