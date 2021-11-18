@@ -1,6 +1,6 @@
-**Date:**10 November,2021
+**Date:** 10 November,2021
 
-**Location:**Slack, Meet
+**Location:** Slack, Meet
 
 **Members:** SH, KH, NJ, SM, JT
 
