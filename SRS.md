@@ -3,13 +3,15 @@
 #                E-Marketing Services Provider 
 #                          Prepared by
 
-***
+|Name | Id|
+|--- | ---|
+|Md. Sakhawat Hossain | 1912476042|
+|Khalid Hasan Prodhan | 1812188642|
+|Sadia Afrin Moumita| 1711598642|
+|Jahin Tasnim Mim| 1831235642|
+|Nusrat Jahan| 1831457642|
 
-                    Md. Sakhawat Hossain - 1912476042
-                    Khalid Hasan Prodhan - 1812188642
-                    Sadia Afrin Moumita – 1711598642
-                    Jahin Tasnim Mim – 1831235642
-                    Nusrat Jahan - 1831457642
+                  
 
 
 #                       North South University
@@ -20,12 +22,13 @@
 Revision History:
 
 
-Revision	Date	Author	  Description
-1	    9.11.2021	Sadia	  Overall description
-2	   10.11.2021	Khalid	  Introduction
-3	   12.11.2021	Jahin	  Feature
-4	   13.11.2021	Nusrat	  Purpose
-5	   14.11.2021	Sakhawat  Requirement and user story
+|Revision |	Date |	Author	 | Description |
+|---      |---        |---       |---          |
+|1	|    9.11.2021|	Sadia	|  Overall description|
+|2	|   10.11.2021|	Khalid	|  Introduction|
+|3	|   12.11.2021|	Jahin	|  Feature|
+|4	|   13.11.2021|	Nusrat	|  Purpose|
+|5	|   14.11.2021|	Sakhawat|  Requirement and user story|
 
 
 
@@ -166,7 +169,7 @@ A software requirements specification (SRS) is a description of a software syste
 
 **E-commerce:**
 
-E-marketing is the process of marketing a product or service using the Internet. E-markerting not only includes marketing on the Internet, but also includes marketing done via e-mail and wireless media. It uses a range of technologies to help connect businesses to their customers. We will build an e-marketing website where people will get the services of web development, web design, branding, marketing strategy and so on support.
+E-marketing is the process of marketing a product or service using the Internet. E-markerting not only includes marketing on the Internet but also includes marketing done via e-mail and wireless media. It uses a range of technologies to help connect businesses to their customers. We will build an e-marketing website where people will get the services of web development, web design, branding, marketing strategy, and so on support.
 
 
 
