@@ -17,5 +17,5 @@ The decision about the frameworks (for implementation purposes) that the team wi
 - Need a workspace in Slack project to track the time the team uses. Someone needs to create and invite team members (using email addresses). We need to decide when to create channels (related to topics) in workplace and need to do all communications there.
 - Need a github account for this project. One team member will create a repo in github and invite the rest of the team members.
 Need github wiki pages to document project details.
--Allocate one/two team members to check coding standards. They should come up with at-least 2 coding standards.
--Allocate one/two team members to check documentation tool(s). They should come up with at-least 1/2 tools (with brief summary of the usage, advantages and disadvantages) for source code level documentation.
+- Allocate one/two team members to check coding standards. They should come up with at-least 2 coding standards.
+- Allocate one/two team members to check documentation tool(s). They should come up with at-least 1/2 tools (with brief summary of the usage, advantages and disadvantages) for source code level documentation.
