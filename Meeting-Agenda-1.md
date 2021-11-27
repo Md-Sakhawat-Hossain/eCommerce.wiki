@@ -3,13 +3,13 @@ Date/Location: 15-Nov-2021, Meet
 **Information Updates/Reminders**
 =============================
 
-The next 6-8 weeks, we are going to work on a project.
-Everyone should be able to use git, github wiki, Trello, Slack.
+- The next 6-8 weeks, we are going to work on a project.
+- Everyone should be able to use git, github wiki, Trello, Slack.
 
 **Decisions Needed**
 ================
-The decision about the programming language that the team will use in the project.
-The decision about the frameworks (for implementation purposes) that the team will use in the project.
+- The decision about the programming language that the team will use in the project.
+- The decision about the frameworks (for implementation purposes) that the team will use in the project.
 
 **General Items**
 =============
