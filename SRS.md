@@ -120,23 +120,81 @@ We have to develop the application in Java Script.
 
 # 3.1 Functional requirements:
 
-1. As a user I want to order web development service. I have a system bug in my existing website. So that, I want to know my website’s bug and solve them with specialized professionals.
- 
-**Confirmation**
+1.   **As a user**
+     **I want** to first login with the website to access the system.
+     **So that,** I can access the services that they have. 
+     **Confirmation**
+     a.	User has to put his name, age, NID number/Passport/Birth Certificate number, contact number, email id and house address.
+     b.	User will get the OTP number when they enter the password.
+     c.	If they put all the information correctly then admin send the OTP on their phone number and then user can enter their website.
+2.   **As a user**
+     **I want** to order my services at home.
+     **So that,** I can get services without any hassle.
+     **Confirmation**
+     a.	User has to put his name, age, NID number/Passport/Birth Certificate number, contact number, email id and house address.
+     b.	User have to choose an available service that they have.
+     c.	User have to put date and time when they wanted to get the services.
+     d.	Then the user gets a confirmation message on their phone number or email address. 
+3.   **As a user**
+     **I want **to share my service experience.
+     **So that,** I can motivate or help other people to book their services.
+     **Confirmation**
+     a.	User have two options: they can share their service purchase experience or can only read others.
+     b.	Anyone can comment on their experience.
+     c.	User have to put their information in the blank box. 
+4.   **As a user**
+     **I want** to be able to consult their customer care in case of an emergency.
+     **So that,** I can get proper guidance.
+     **Confirmation**
+     a.	User have to put their name, age, email id and type of information that they wanted to know and request an appointment.
+     b.	User will be given an online meeting link if their request is accepted.
+     c.	User can share their confusion about the services in the message.
+     d. User has to wait if all the customer care person is busy.
 
-The user has to select a web development service. Then, after reading the description and matching it with the desired price, user can order the services. 
-The admin will review the buying request.
-After accepting the order request, the user will be notified about the purchase. Then user can get his desired service.
-User can add more services. User can also cancel the service if he is not happy with the service.
+5.   **As a user**
+     **I want** to keep track of my product
+     **So that,** I will be able to know in what condition my product is.
+     **Confirmation**
+     a.	Users have to put the product ID in a specific section.
+     b.	The system will verify if there is a product of that ID.
+     c.	If the parcel ID is verified, the system will show the status of the parcel.
+6.   **As a user**
+     **I want** a cost calculator for buying and delivering parcels
+     **So that,** I will know the estimated cost of my product with delivery cost before placing the order.
+     **Confirmation**
+     a.	The user has to provide the necessary information about the parcel.
+     b.	The system will ensure that the information.
+     c.	If the information is verified, the system will show the estimated cost added with delivery cost of the parcel.
+7.   **As an admin**
+     **I want** a circular job window
+     **So that,** I can post a job for my company
+     **Confirmation**
+     a.	Admin can post job offers in the job window.
+     b.	A standard user can apply for the job.
+     c.	Admin can view the applied candidate for their job.
+8.   **As an admin**
+     **I want** to send a confirmation mail for a newly booked product.
+     **So that,** the customer and the receiver will know that the product has been booked successfully
+     **Confirmation**
+     a.	Standard customers will book a product providing receiver information
+     b.	The system will verify all information and product category
+     c.	If the information is verified, the system will send a confirmation mail to the customer and the receiver providing the order ID and all the 
+        parcel details.
+9.   **As a user** 
+     **I want** to test a demo service
+     **So that,** I can know about their services.
+     **Confirmation**
+     a.	Customer will buy a service on demo request.
+     b.	Admin will review the request.
+     c.	Upon successful review, user can enjoy the demo free services.
+10.  **As a user**
+     **I want** to brand my marketing product. 
+     **So that,** I can boost my business. 
+     **Confirmation**
+     a.	User will select marketing brand service.
+     b.	Upon purchasing admin will get the request
+     c.	After the payment confirmation and mail verification user will get the marketing team.
 
-2. As a user I want to brand my marketing product. So I want to buy the e-commerce service. If the facility of the service matched with the user’s requirement, user can click the purchase and buy the service.
- 
-**Confirmation **
-
-User has to select a marketing service. Then, after reading the description and seeing the sample user can order the services. 
-The admin will review the buying request.
-After accepting the order request, the user will be notified about the purchase. Then user can get his desired service.
-User can add more services. User can also cancel the service if he is not happy with the service.
 
 # 3.2 Non Functional Requirements
 
