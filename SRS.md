@@ -129,7 +129,9 @@ We have to develop the application in Java Script.
      **Confirmation**
 
      a.	User has to put his name, age, NID number/Passport/Birth Certificate number, contact number, email id and house address.
+
      b.	User will get the OTP number when they enter the password.
+
      c.	If they put all the information correctly then admin send the OTP on their phone number and then user can enter their website.
 
 2.   **As a user**
@@ -141,8 +143,11 @@ We have to develop the application in Java Script.
      **Confirmation**
 
      a.	User has to put his name, age, NID number/Passport/Birth Certificate number, contact number, email id and house address.
+
      b.	User have to choose an available service that they have.
+
      c.	User have to put date and time when they wanted to get the services.
+
      d.	Then the user gets a confirmation message on their phone number or email address.
  
 3.   **As a user**
@@ -154,7 +159,9 @@ We have to develop the application in Java Script.
      **Confirmation**
 
      a.	User have two options: they can share their service purchase experience or can only read others.
+
      b.	Anyone can comment on their experience.
+
      c.	User have to put their information in the blank box. 
 
 4.   **As a user**
@@ -166,8 +173,11 @@ We have to develop the application in Java Script.
      **Confirmation**
 
      a.	User have to put their name, age, email id and type of information that they wanted to know and request an appointment.
+
      b.	User will be given an online meeting link if their request is accepted.
+
      c.	User can share their confusion about the services in the message.
+
      d. User has to wait if all the customer care person is busy.
 
 5.   **As a user**
@@ -179,7 +189,9 @@ We have to develop the application in Java Script.
      **Confirmation**
 
      a.	Users have to put the product ID in a specific section.
+
      b.	The system will verify if there is a product of that ID.
+
      c.	If the parcel ID is verified, the system will show the status of the parcel.
 
 6.   **As a user**
@@ -191,7 +203,9 @@ We have to develop the application in Java Script.
      **Confirmation**
 
      a.	The user has to provide the necessary information about the parcel.
+
      b.	The system will ensure that the information.
+
      c.	If the information is verified, the system will show the estimated cost added with delivery cost of the parcel.
 
 7.   **As an admin**
@@ -203,7 +217,9 @@ We have to develop the application in Java Script.
      **Confirmation**
 
      a.	Admin can post job offers in the job window.
+
      b.	A standard user can apply for the job.
+
      c.	Admin can view the applied candidate for their job.
 
 8.   **As an admin**
@@ -215,7 +231,9 @@ We have to develop the application in Java Script.
      **Confirmation**
 
      a.	Standard customers will book a product providing receiver information.
+
      b.	The system will verify all information and product categories.
+
      c.	If the information is verified, the system will send a confirmation mail to the customer and the receiver providing the order ID and all the 
         parcel details.
 
@@ -228,7 +246,9 @@ We have to develop the application in Java Script.
      **Confirmation**
 
      a.	Customer will buy a service on demo request.
+
      b.	Admin will review the request.
+
      c.	Upon successful review, user can enjoy the demo free services.
 
 10.  **As a user**
@@ -240,7 +260,9 @@ We have to develop the application in Java Script.
      **Confirmation**
 
      a.	User will select marketing brand service.
+
      b.	Upon purchasing admin will get the request.
+
      c.	After the payment confirmation and mail verification user will get the marketing team.
 
 
