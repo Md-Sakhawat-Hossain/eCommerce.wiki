@@ -147,7 +147,7 @@ We have to develop the application in Java Script.
  
 3.   **As a user**
 
-     **I want **to share my service experience.
+     **I want** to share my service experience.
 
      **So that,** I can motivate or help other people to book their services.
 
@@ -184,7 +184,7 @@ We have to develop the application in Java Script.
 
 6.   **As a user**
 
-     **I want** a cost calculator for buying and delivering parcels
+     **I want** a cost calculator for buying and delivering parcels.
 
      **So that,** I will know the estimated cost of my product with delivery cost before placing the order.
 
@@ -210,18 +210,18 @@ We have to develop the application in Java Script.
 
      **I want** to send a confirmation mail for a newly booked product.
 
-     **So that,** the customer and the receiver will know that the product has been booked successfully
+     **So that,** the customer and the receiver will know that the product has been booked successfully.
 
      **Confirmation**
 
-     a.	Standard customers will book a product providing receiver information
-     b.	The system will verify all information and product category
+     a.	Standard customers will book a product providing receiver information.
+     b.	The system will verify all information and product categories.
      c.	If the information is verified, the system will send a confirmation mail to the customer and the receiver providing the order ID and all the 
         parcel details.
 
 9.   **As a user** 
 
-     **I want** to test a demo service
+     **I want** to test a demo service.
 
      **So that,** I can know about their services.
 
@@ -240,7 +240,7 @@ We have to develop the application in Java Script.
      **Confirmation**
 
      a.	User will select marketing brand service.
-     b.	Upon purchasing admin will get the request
+     b.	Upon purchasing admin will get the request.
      c.	After the payment confirmation and mail verification user will get the marketing team.
 
 
