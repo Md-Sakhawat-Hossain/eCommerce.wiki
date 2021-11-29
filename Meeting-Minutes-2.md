@@ -41,7 +41,6 @@
 |Use Case Diagram| JS & NJ |	30th-November-2021|
 |Doccumentation	|MSH & KHP |	30th-November-2021|
 |Coding Standards |MSH & SAM|	30th-November-2021|
-
-|Functional and non-functional Requirement|	MSH, SS, JS & KHP| 30th-November-2021|
-|Meeting Agenda & Meeting Minutes|	KHP|	30th-November-2021|
+|Functional and non-functional Requirement| MSH, SS, JS & KHP| 30th-November-2021|
+|Meeting Agenda & Meeting Minutes| KHP|	30th-November-2021|
 |UI design|	MSH|	30th- November-2021|
