@@ -2,12 +2,12 @@
 
 **Date: 30.11.21**
 
-**Information Updates/Reminders**
+# Information Updates/Reminders
 
 •This following week we are going to work on a used case diagram, use case details, documentation, coding standards, UI design, Functional & 
  nonfunctional of SRS
 
-**Decisions Needed**
+# Decisions Needed
 
 •For our online e commerce system project We need to complete the use case diagram along with the details of each use case (i.e. extended use case)
 
@@ -19,7 +19,7 @@
 
 •UI design
 
-**General Items**
+# General Items
 
 •For this project allocate two members to create a Use case diagram.
 
