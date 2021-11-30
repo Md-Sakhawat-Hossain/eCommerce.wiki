@@ -64,7 +64,7 @@ function App() {
 
 Styleguidist will display your components’ JSDoc comment blocks. Also, it will pick up props from propTypes declarations and display them in a table.
 
-#Source Code Documentation:
+**Source Code Documentation:**
 
 ```import React from 'react'
 import PropTypes from 'prop-types'
