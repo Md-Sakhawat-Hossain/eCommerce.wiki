@@ -86,7 +86,7 @@ case the user forgets the password.
  
 3. Exception: Stay in the same page.
 
-**4. Title: Service view**
+**3. Title: Service view**
 
 **Actor: User**
 
@@ -124,7 +124,7 @@ case the user forgets the password.
 
 3. Exception: Stay in the same page.
 
-# 4. Title: Add Service
+# 5. Title: Add Service
  
 **Actor: User**
 
@@ -164,7 +164,7 @@ case the user forgets the password.
 
 3. Exception: Stay in the same page.
 
-# 5. Title: Complete checkout
+# 6. Title: Complete checkout
 
 **Actor: User**
 
@@ -210,7 +210,7 @@ case the user forgets the password.
 
 3. Exception: Stay in the same page.
 
-# 6. Title: Logout
+# 7. Title: Logout
 
 **Actor: User**
 
@@ -250,7 +250,7 @@ password again the next time they try to sign in.
 
 3. Exception: Stay in the same page.
 
-# 7. TITLE: Review
+# 8. TITLE: Review
 
 **Actor: User**
 
@@ -290,7 +290,7 @@ password again the next time they try to sign in.
 
 3. Exception: Stay in the same page.
 
-# 8. TITLE:
+# 9. TITLE: Admin Board
 
 **Actor: Admin**
 
