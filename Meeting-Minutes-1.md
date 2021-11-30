@@ -21,4 +21,4 @@
 |1. Doing research about coding standards.| NJ, SAM| 20 November, 2021|
 |2. Get a brief idea about the framework and programming language.| MSH| 20 November, 2021|
 |3. Get a general idea about the documentation tools.| KHP, JT|20 November, 2021|
-|4. Complete the SRS of the project.| SH, KH, NJ, SM, JT| 20 November, 2021|
+|4. Complete the SRS of the project.| MSH, KHP, NJ, SAM, JT| 20 November, 2021|
