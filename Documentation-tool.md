@@ -57,8 +57,8 @@ function App() {
       <ProductList />
     </div>
   );
-}```
-
+}
+```
 
 # Documentation Tool: Styleguidist
 
@@ -83,4 +83,5 @@ export default class Button extends React.Component {
   render() {
     /* ... */
   }
-}```
+}
+```
