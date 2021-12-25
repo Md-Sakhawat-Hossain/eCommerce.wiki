@@ -7,9 +7,11 @@ Date: 20.12.21
 
 # Decisions Needed
 •For our online e commerce system, we need to complete the unit testing tool.
+
 •Coding Part.
 
 # General Items
 •Each member should start working on their coding for selected functions.
+
 •Each members have to do unit testing. 
 
