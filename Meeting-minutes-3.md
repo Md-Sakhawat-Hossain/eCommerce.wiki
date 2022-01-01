@@ -1,8 +1,12 @@
-**Date: 20 December, 2021**
-**Location: ** Meet
-**Attendees: ** MSH, KHP, NJ, SAM, JT
-**Start time: ** 10.30pm
-**End time: ** 11.30
+**Date:** **20 December, 2021**
+
+**Location: ** **Meet**
+
+**Attendees: ** **MSH, KHP, NJ, SAM, JT**
+
+**Start time: ** **10.30pm**
+
+**End time: ** **11.30**
 
 # Decisions
 1. Unit testing tool “Jest” is selected for the project.
