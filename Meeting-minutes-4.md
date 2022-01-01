@@ -2,11 +2,11 @@
 
 **Location:** **Meet**
 
-**Attendees: MSH, KHP, NJ, SAM, JT **
+**Attendees:** **MSH, KHP, NJ, SAM, JT**
 
-**Start time: 10.30pm **
+**Start time:** **10.30pm** 
 
-**End time: 11.30 **
+**End time:** **11.30 **
 
 # Decisions:
 1. Coding completion.
