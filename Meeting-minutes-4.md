@@ -1,6 +1,6 @@
 **date: 1 January, 2022**
 
-**Location: ** Meet **
+**Location: ** **Meet**
 
 **Attendees:** ** MSH, KHP, NJ, SAM, JT **
 
