@@ -34,3 +34,20 @@ test('Link changes the class when hovered', () => {
   expect(tree).toMatchSnapshot();
 });
 ```
+
+```
+ "dependencies": {
+    "react": "<current-version>",
+    "react-dom": "<current-version>"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "<current-version>",
+    "@babel/preset-react": "<current-version>",
+    "babel-jest": "<current-version>",
+    "jest": "<current-version>",
+    "react-test-renderer": "<current-version>"
+  },
+  "scripts": {
+    "test": "jest"
+  }
+```
