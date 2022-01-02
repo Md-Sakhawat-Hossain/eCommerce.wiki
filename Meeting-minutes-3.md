@@ -21,4 +21,4 @@ Complete the coding part
 |Coding for sign in, sign up, login, email-confirmation| SAM| 02/01/2022|
 |Coding for Customer feature, add-delete service| JT| 02/01/2022|
 |Coding for navigation bar, homepage| KHP| 02/01/2022|
-|Coding for payment option, discount offer, user rating| NJ| 02/01/2022|
+|Coding for payment option, contact , user rating| NJ| 02/01/2022|
